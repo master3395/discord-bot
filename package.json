@@ -12,7 +12,7 @@
     "test-coverage": "NODE_PATH=. ts-node $(npm bin)/istanbul cover _mocha -- 'discord-bot/**/*.spec.ts'"
   },
   "dependencies": {
-    "axios": "^0.15.3",
+    "axios": "^1.13.5",
     "discord.js": "^10.0.1",
     "node-opus": "^0.2.4",
     "opusscript": "0.0.1",
